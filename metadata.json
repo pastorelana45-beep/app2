@@ -1,0 +1,7 @@
+{
+  "name": "VocalSynth Pro",
+  "description": "Workstation professionale per trasformare la voce in MIDI con oltre 50 strumenti.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
